@@ -1,23 +1,23 @@
 # Shop
 
-Welcome to Shop e-commerce platform 
+Welcome to Shop e-commerce platform
 
 ## Features
 
-*   **Product Catalog:** Browse a wide range of products fetched from a live API.
-*   **Advanced Filtering & Searching:** Easily find products by searching for keywords, filtering by category, or adjusting the price range.
-*   **Persistent Shopping Cart:** Add products to a shopping cart that remembers your items between visits. Users can add, remove, and adjust item quantities.
-*   **Responsive Design:** A mobile-first design that looks great on any device, from desktops to smartphones.
-*   **Modern UI:** Built with the sleek and customizable UI components from [ShadCN UI](https://ui.shadcn.com/).
+- **Product Catalog:** Browse a wide range of products fetched from a live API.
+- **Advanced Filtering & Searching:** Easily find products by searching for keywords, filtering by category, or adjusting the price range.
+- **Persistent Shopping Cart:** Add products to a shopping cart that remembers your items between visits. Users can add, remove, and adjust item quantities.
+- **Responsive Design:** A mobile-first design that looks great on any device, from desktops to smartphones.
+- **Modern UI:** Built with the sleek and customizable UI components from [ShadCN UI](https://ui.shadcn.com/).
 
 ## Tech Stack
 
-*   **Framework:** [Next.js](https://nextjs.org/) (using the App Router)
-*   **Language:** [TypeScript](https://www.typescriptlang.org/)
-*   **UI Components:** [ShadCN UI](https://ui.shadcn.com/)
-*   **Styling:** [Tailwind CSS](https://tailwindcss.com/)
-*   **State Management:** [Redux Toolkit](https://redux-toolkit.js.org/) with [Redux Persist](https://github.com/rt2zz/redux-persist)
-*   **Icons:** [Lucide React](https://lucide.dev/guide/packages/lucide-react)
+- **Framework:** [Next.js](https://nextjs.org/) (using the App Router)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **UI Components:** [ShadCN UI](https://ui.shadcn.com/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **State Management:** [Redux Toolkit](https://redux-toolkit.js.org/) with [Redux Persist](https://github.com/rt2zz/redux-persist)
+- **Icons:** [Lucide React](https://lucide.dev/guide/packages/lucide-react)
 
 ## Getting Started
 
